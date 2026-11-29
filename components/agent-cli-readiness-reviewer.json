@@ -1,10 +1,10 @@
 {
   "name": "agent-cli-readiness-reviewer",
   "dist-tags": {
-    "latest": "3.38.6"
+    "latest": "3.38.7"
   },
   "versions": {
-    "3.38.6": {
+    "3.38.7": {
       "name": "agent-cli-readiness-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches CLI command definitions, argument parsing, or command handler implementations. Reviews CLI code for agent readiness -- how well the CLI serves autonomous agents, not just human users.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/cli-readiness-reviewer.md",
           "target": "agents/review/cli-readiness-reviewer.md",
-          "integrity": "sha256-61P2yeoMjjgSZKjK61MhexebZ5HWENJXA2Amn7EN6l8="
+          "integrity": "sha256-R/G6fEpT71CQha0x45fxFe6E6kkXhWGuMs4z9Q1LIU8="
         }
       ]
     }

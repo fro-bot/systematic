@@ -1,10 +1,10 @@
 {
   "name": "agent-security-reviewer",
   "dist-tags": {
-    "latest": "3.38.6"
+    "latest": "3.38.7"
   },
   "versions": {
-    "3.38.6": {
+    "3.38.7": {
       "name": "agent-security-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches auth middleware, public endpoints, user input handling, or permission checks. Reviews code for exploitable vulnerabilities.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/security-reviewer.md",
           "target": "agents/review/security-reviewer.md",
-          "integrity": "sha256-lya1S4prhy+eUfkBagJwHX8vp/UEPdO+Sh5ixPD2VGo="
+          "integrity": "sha256-H5pYG01AL/QlaV6Msd6ckcOo35bkkw9Ggp3FoaflbX8="
         }
       ]
     }
