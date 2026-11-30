@@ -1,18 +1,18 @@
 {
   "name": "using-systematic",
   "dist-tags": {
-    "latest": "3.38.8"
+    "latest": "3.39.0"
   },
   "versions": {
-    "3.38.8": {
+    "3.39.0": {
       "name": "using-systematic",
       "type": "skill",
-      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill tool invocation before ANY response including clarifying questions",
+      "description": "Use when starting a primary session - establishes how to find and use skills, requiring skill tool invocation before ANY response including clarifying questions. A dispatched subagent skips it.",
       "files": [
         {
           "path": "skills/using-systematic/SKILL.md",
           "target": "skills/using-systematic/SKILL.md",
-          "integrity": "sha256-J1MuGydgw2pN6Vc1kyZ/hLRNcS6vE38/xt36WcuhGDM="
+          "integrity": "sha256-9h+tYfziAhoexNZnZ+2KW333F4//e2opQ9hnQnTdk7o="
         },
         {
           "path": "skills/using-systematic/references/claude-code-profile.md",
