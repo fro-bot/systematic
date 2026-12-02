@@ -1,10 +1,10 @@
 {
   "name": "agent-orchestrator",
   "dist-tags": {
-    "latest": "3.40.0"
+    "latest": "3.40.1"
   },
   "versions": {
-    "3.40.0": {
+    "3.40.1": {
       "name": "agent-orchestrator",
       "type": "agent",
       "description": "Primary agent that coordinates work: it routes bounded pieces to explorer, oracle, designer, fixer, council seats and the workflow agents, briefs each child, verifies what comes back, and reports. It is the default agent unless `default_agent` names another.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/workflow/orchestrator.md",
           "target": "agents/workflow/orchestrator.md",
-          "integrity": "sha256-I+zF73zDw6AWKbDqoNPA7xL/b9hkQg43PpOvOE9KFv0="
+          "integrity": "sha256-w7Ywq57Dn5xTkRpFhVBGCCwU7/r/K4JUPa53IhRBZE8="
         }
       ]
     }
