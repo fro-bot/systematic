@@ -1,0 +1,20 @@
+{
+  "name": "agent-explorer",
+  "dist-tags": {
+    "latest": "3.40.0"
+  },
+  "versions": {
+    "3.40.0": {
+      "name": "agent-explorer",
+      "type": "agent",
+      "description": "Read-only codebase scout. Finds where something lives, how a feature is wired, and which files a change would touch, then reports paths and line numbers. Use for fast, parallel discovery before planning or editing. Never edits files or runs commands.",
+      "files": [
+        {
+          "path": "agents/research/explorer.md",
+          "target": "agents/research/explorer.md",
+          "integrity": "sha256-e02AxjSheLbRqujEKdenaAdmTGUMX9eXPLtd+O4G0vQ="
+        }
+      ]
+    }
+  }
+}

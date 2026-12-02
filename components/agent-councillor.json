@@ -1,0 +1,20 @@
+{
+  "name": "agent-councillor",
+  "dist-tags": {
+    "latest": "3.40.0"
+  },
+  "versions": {
+    "3.40.0": {
+      "name": "agent-councillor",
+      "type": "agent",
+      "description": "One independent seat in a council. Reads the question and the code, forms its own view, and returns a structured verdict with stance, reasoning and uncertainty. Read-only. Dispatched by the orchestrator for council runs, or directly when a second opinion is wanted.",
+      "files": [
+        {
+          "path": "agents/review/councillor.md",
+          "target": "agents/review/councillor.md",
+          "integrity": "sha256-+IQv8+QbIilSOLZoMzIicwZnJrmwXzwtKsj0Gy2K13s="
+        }
+      ]
+    }
+  }
+}

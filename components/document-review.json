@@ -1,10 +1,10 @@
 {
   "name": "document-review",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "document-review",
       "type": "skill",
       "description": "Review requirements or plan documents using parallel persona agents that surface role-specific issues. Use when a requirements document or plan document exists and the user wants to improve it.",
@@ -12,7 +12,7 @@
         {
           "path": "skills/document-review/SKILL.md",
           "target": "skills/document-review/SKILL.md",
-          "integrity": "sha256-CZ5HIrXi5h3xvAJ6PD25hUEtOn67P/usc0Mkwn/MKjI="
+          "integrity": "sha256-vyEjmKXZFrVm6kqzv/aWxZGc8EvTo4r/UpZ3pAAJ3U4="
         },
         {
           "path": "skills/document-review/references/findings-schema.json",

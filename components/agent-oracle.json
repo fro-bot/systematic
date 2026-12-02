@@ -1,0 +1,20 @@
+{
+  "name": "agent-oracle",
+  "dist-tags": {
+    "latest": "3.40.0"
+  },
+  "versions": {
+    "3.40.0": {
+      "name": "agent-oracle",
+      "type": "agent",
+      "description": "Read-only senior reviewer for hard problems. Reasons about architecture, root causes, tradeoffs and the risk of a change, and returns a recommendation with its evidence. Use when a decision is costly to reverse or a bug has resisted attempts. Never edits files or runs commands.",
+      "files": [
+        {
+          "path": "agents/review/oracle.md",
+          "target": "agents/review/oracle.md",
+          "integrity": "sha256-B8xXnaaP+Sbrt1+GRLseakfNDsRm1lum5ONfwbjV3Cg="
+        }
+      ]
+    }
+  }
+}

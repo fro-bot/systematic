@@ -1,0 +1,20 @@
+{
+  "name": "agent-fixer",
+  "dist-tags": {
+    "latest": "3.40.0"
+  },
+  "versions": {
+    "3.40.0": {
+      "name": "agent-fixer",
+      "type": "agent",
+      "description": "Fast implementer for a well-specified change. Takes an ad hoc brief, makes the edit, runs the narrow check, and reports. Use for bounded fixes, refactors and tests where the plan is already clear. Writes files; never starts another agent. Not a plan-unit executor; use systematic-implementer for plan units.",
+      "files": [
+        {
+          "path": "agents/workflow/fixer.md",
+          "target": "agents/workflow/fixer.md",
+          "integrity": "sha256-aFhWbdHiYZUEdBRikO282/pr5M16L03ZWS1iM93BdoQ="
+        }
+      ]
+    }
+  }
+}

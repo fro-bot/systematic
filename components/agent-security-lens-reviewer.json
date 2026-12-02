@@ -1,10 +1,10 @@
 {
   "name": "agent-security-lens-reviewer",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agent-security-lens-reviewer",
       "type": "agent",
       "description": "Evaluates planning documents for security gaps at the plan level -- auth/authz assumptions, data exposure risks, API surface vulnerabilities, and missing threat model elements. Spawned by the document-review skill.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/document-review/security-lens-reviewer.md",
           "target": "agents/document-review/security-lens-reviewer.md",
-          "integrity": "sha256-J6ncvnBKAdhdYRJd1Qh6xLawpV64WWl2i/hP9NMjO8g="
+          "integrity": "sha256-MKnQ2qyRkgdzkCDMXvGDeZzIg74OpbF6ZeT06uQGTDs="
         }
       ]
     }

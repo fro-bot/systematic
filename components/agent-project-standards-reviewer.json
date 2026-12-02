@@ -1,10 +1,10 @@
 {
   "name": "agent-project-standards-reviewer",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agent-project-standards-reviewer",
       "type": "agent",
       "description": "Always-on code-review persona. Audits changes against the project's own AGENTS.md standards -- frontmatter rules, reference inclusion, naming conventions, cross-platform portability, and tool selection policies.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/project-standards-reviewer.md",
           "target": "agents/review/project-standards-reviewer.md",
-          "integrity": "sha256-K+QnSKTWLgk17CtN9UDElI2Uzycbtvcvn1FCiaqLBdI="
+          "integrity": "sha256-eoV6mqNznjwfcKeJhH+QzZ9A9iwMVWcfS9xcCwS7s0M="
         }
       ]
     }

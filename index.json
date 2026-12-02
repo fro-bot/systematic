@@ -1,7 +1,7 @@
 {
   "name": "Systematic",
   "namespace": "systematic",
-  "version": "3.39.0",
+  "version": "3.40.0",
   "author": "Marcus R. Brown <human@fro.bot>",
   "components": [
     {
@@ -70,6 +70,11 @@
       "description": "Always-on code-review persona. Reviews code for logic errors, edge cases, state management bugs, error propagation failures, and intent-vs-implementation mismatches."
     },
     {
+      "name": "agent-councillor",
+      "type": "agent",
+      "description": "One independent seat in a council. Reads the question and the code, forms its own view, and returns a structured verdict with stance, reasoning and uncertainty. Read-only. Dispatched by the orchestrator for council runs, or directly when a second opinion is wanted."
+    },
+    {
       "name": "agent-data-migrations-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches migration files, schema changes, data transformations, or backfill scripts. Reviews code for data integrity and migration safety."
@@ -90,9 +95,24 @@
       "description": "Reviews planning documents for missing design decisions -- information architecture, interaction states, user flows, and AI slop risk. Uses dimensional rating to identify gaps. Spawned by the document-review skill."
     },
     {
+      "name": "agent-designer",
+      "type": "agent",
+      "description": "Frontend and UI implementer with a design eye. Builds and revises components, layouts, styles and interaction details, and checks the result in the browser when it can. Use for work where look, feel and usability matter. Writes files; never starts another agent."
+    },
+    {
+      "name": "agent-explorer",
+      "type": "agent",
+      "description": "Read-only codebase scout. Finds where something lives, how a feature is wired, and which files a change would touch, then reports paths and line numbers. Use for fast, parallel discovery before planning or editing. Never edits files or runs commands."
+    },
+    {
       "name": "agent-feasibility-reviewer",
       "type": "agent",
       "description": "Evaluates whether proposed technical approaches in planning documents will survive contact with reality -- architecture conflicts, dependency gaps, migration risks, and implementability. Spawned by the document-review skill."
+    },
+    {
+      "name": "agent-fixer",
+      "type": "agent",
+      "description": "Fast implementer for a well-specified change. Takes an ad hoc brief, makes the edit, runs the narrow check, and reports. Use for bounded fixes, refactors and tests where the plan is already clear. Writes files; never starts another agent. Not a plan-unit executor; use systematic-implementer for plan units."
     },
     {
       "name": "agent-framework-docs-researcher",
@@ -133,6 +153,16 @@
       "name": "agent-native-audit",
       "type": "skill",
       "description": "Run comprehensive agent-native architecture review with scored principles"
+    },
+    {
+      "name": "agent-oracle",
+      "type": "agent",
+      "description": "Read-only senior reviewer for hard problems. Reasons about architecture, root causes, tradeoffs and the risk of a change, and returns a recommendation with its evidence. Use when a decision is costly to reverse or a bug has resisted attempts. Never edits files or runs commands."
+    },
+    {
+      "name": "agent-orchestrator",
+      "type": "agent",
+      "description": "Primary agent that coordinates work: it routes bounded pieces to explorer, oracle, designer, fixer, council seats and the workflow agents, briefs each child, verifies what comes back, and reports. It is the default agent unless `default_agent` names another."
     },
     {
       "name": "agent-pattern-recognition-specialist",

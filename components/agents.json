@@ -1,10 +1,10 @@
 {
   "name": "agents",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agents",
       "type": "bundle",
       "description": "All Systematic agents",
@@ -22,17 +22,22 @@
         "agent-coherence-reviewer",
         "agent-connections-researcher",
         "agent-correctness-reviewer",
+        "agent-councillor",
         "agent-data-migrations-reviewer",
         "agent-deployment-verification-agent",
         "agent-design-iterator",
         "agent-design-lens-reviewer",
+        "agent-designer",
+        "agent-explorer",
         "agent-feasibility-reviewer",
+        "agent-fixer",
         "agent-framework-docs-researcher",
         "agent-git-history-analyzer",
         "agent-issue-intelligence-analyst",
         "agent-kieran-typescript-reviewer",
         "agent-learnings-researcher",
         "agent-maintainability-reviewer",
+        "agent-oracle",
         "agent-pattern-recognition-specialist",
         "agent-performance-reviewer",
         "agent-pr-comment-resolver",

@@ -1,10 +1,10 @@
 {
   "name": "ce-review",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "ce-review",
       "type": "skill",
       "description": "Structured code review using tiered persona agents, confidence-gated findings, and a merge/dedup pipeline. Use when reviewing code changes before creating a PR.",
@@ -12,7 +12,7 @@
         {
           "path": "skills/ce-review/SKILL.md",
           "target": "skills/ce-review/SKILL.md",
-          "integrity": "sha256-BVl4snPyS0JMoFFed3Hmyw8pE5Tva/WhHnMU/ksAJSw="
+          "integrity": "sha256-/0eI5Yywy13F6csBxT2hDMUcOswTA6hW1VWgtJmwV1A="
         },
         {
           "path": "skills/ce-review/references/diff-scope.md",
@@ -62,7 +62,7 @@
         {
           "path": "skills/ce-review/references/subagent-template.md",
           "target": "skills/ce-review/references/subagent-template.md",
-          "integrity": "sha256-dQpL0PXEti4zwYFfVXkCOExYQuQne74e7Vy3wKAPEaw="
+          "integrity": "sha256-OFuwTn3CgtgDaTUQVq6Aw8nv2IU0+HoeedjPqwbdXhM="
         },
         {
           "path": "skills/ce-review/references/synthesis-artifact-contract.md",

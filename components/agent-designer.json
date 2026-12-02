@@ -1,0 +1,20 @@
+{
+  "name": "agent-designer",
+  "dist-tags": {
+    "latest": "3.40.0"
+  },
+  "versions": {
+    "3.40.0": {
+      "name": "agent-designer",
+      "type": "agent",
+      "description": "Frontend and UI implementer with a design eye. Builds and revises components, layouts, styles and interaction details, and checks the result in the browser when it can. Use for work where look, feel and usability matter. Writes files; never starts another agent.",
+      "files": [
+        {
+          "path": "agents/design/designer.md",
+          "target": "agents/design/designer.md",
+          "integrity": "sha256-Y0TeejvUrpM2rJe/diuWzzXV+jljYuIbch/MQD8uwso="
+        }
+      ]
+    }
+  }
+}

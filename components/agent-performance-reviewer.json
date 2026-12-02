@@ -1,10 +1,10 @@
 {
   "name": "agent-performance-reviewer",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agent-performance-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches database queries, loop-heavy data transforms, caching layers, or I/O-intensive paths. Reviews code for runtime performance and scalability issues.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/performance-reviewer.md",
           "target": "agents/review/performance-reviewer.md",
-          "integrity": "sha256-a3fh3XCeyPsv+pC00/M4qtE7hG3MmKLF2yBe0aF65k4="
+          "integrity": "sha256-C8Rbi7bPKimcrRpwF491tJGTYbn7SjozJx5t1WOoCic="
         }
       ]
     }

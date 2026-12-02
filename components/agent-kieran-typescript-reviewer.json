@@ -1,10 +1,10 @@
 {
   "name": "agent-kieran-typescript-reviewer",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agent-kieran-typescript-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches TypeScript code. Reviews changes with Kieran's strict bar for type safety, clarity, and maintainability.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/kieran-typescript-reviewer.md",
           "target": "agents/review/kieran-typescript-reviewer.md",
-          "integrity": "sha256-Eb/yHgZX02YHRHNPE6SrF8XaiTzePw9a5IMFEYf9ydA="
+          "integrity": "sha256-x1mu5twtr4S2fal10K2Aasl5f/tHI3iS0VHezAzTlPM="
         }
       ]
     }

@@ -1,10 +1,10 @@
 {
   "name": "agent-reliability-reviewer",
   "dist-tags": {
-    "latest": "3.39.0"
+    "latest": "3.40.0"
   },
   "versions": {
-    "3.39.0": {
+    "3.40.0": {
       "name": "agent-reliability-reviewer",
       "type": "agent",
       "description": "Conditional code-review persona, selected when the diff touches error handling, retries, circuit breakers, timeouts, health checks, background jobs, or async handlers. Reviews code for production reliability and failure modes.",
@@ -12,7 +12,7 @@
         {
           "path": "agents/review/reliability-reviewer.md",
           "target": "agents/review/reliability-reviewer.md",
-          "integrity": "sha256-r05FBbHSR1xd+BbihvH/8mhQgJ2vBRP/PJwY9HTGl2I="
+          "integrity": "sha256-4m5AIpIMtPGVPPeUp/6LMpqpOVqTnaBxO6OLcv2CEFg="
         }
       ]
     }
