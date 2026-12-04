@@ -1,10 +1,10 @@
 {
   "name": "ce-review",
   "dist-tags": {
-    "latest": "3.40.1"
+    "latest": "3.40.2"
   },
   "versions": {
-    "3.40.1": {
+    "3.40.2": {
       "name": "ce-review",
       "type": "skill",
       "description": "Structured code review using tiered persona agents, confidence-gated findings, and a merge/dedup pipeline. Use when reviewing code changes before creating a PR.",
@@ -12,7 +12,7 @@
         {
           "path": "skills/ce-review/SKILL.md",
           "target": "skills/ce-review/SKILL.md",
-          "integrity": "sha256-/0eI5Yywy13F6csBxT2hDMUcOswTA6hW1VWgtJmwV1A="
+          "integrity": "sha256-fKh6tDbLRqhOs6AbSNIhwODw69H4DiL1/4bFI61J2y8="
         },
         {
           "path": "skills/ce-review/references/diff-scope.md",
@@ -32,7 +32,7 @@
         {
           "path": "skills/ce-review/references/pipeline-invocation.md",
           "target": "skills/ce-review/references/pipeline-invocation.md",
-          "integrity": "sha256-6kFHUelMVd2RvIYdd6ofXyJkWbd6nbiwJG/aqXCftlo="
+          "integrity": "sha256-QhMzmwt5USCW32RQg6//X3IfL5Ogt67tg1v8brm8JiE="
         },
         {
           "path": "skills/ce-review/references/resolve-base.sh",

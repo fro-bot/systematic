@@ -1,10 +1,10 @@
 {
   "name": "agent-oracle",
   "dist-tags": {
-    "latest": "3.40.1"
+    "latest": "3.40.2"
   },
   "versions": {
-    "3.40.1": {
+    "3.40.2": {
       "name": "agent-oracle",
       "type": "agent",
       "description": "Senior advisor for hard problems. Reasons about architecture, root causes, tradeoffs and the risk of a change, and returns a recommendation with its evidence. Can run commands that only read to check its claims, and makes no file edits. Use when a decision is costly to reverse or a bug has resisted attempts.",

@@ -1,10 +1,10 @@
 {
   "name": "agent-fixer",
   "dist-tags": {
-    "latest": "3.40.1"
+    "latest": "3.40.2"
   },
   "versions": {
-    "3.40.1": {
+    "3.40.2": {
       "name": "agent-fixer",
       "type": "agent",
       "description": "Fast implementer for a well-specified change. Takes an ad hoc brief, makes the edit, runs the narrow check, and reports. Use for bounded fixes, refactors and tests where the plan is already clear. Writes files; never starts another agent. Not a plan-unit executor; use systematic-implementer for plan units.",
