@@ -1,10 +1,10 @@
 {
   "name": "using-systematic",
   "dist-tags": {
-    "latest": "3.40.2"
+    "latest": "3.41.0"
   },
   "versions": {
-    "3.40.2": {
+    "3.41.0": {
       "name": "using-systematic",
       "type": "skill",
       "description": "Use when starting a primary session - establishes how to find and use skills, requiring skill tool invocation before ANY response including clarifying questions. A dispatched subagent skips it.",
@@ -22,7 +22,7 @@
         {
           "path": "skills/using-systematic/references/opencode-profile.md",
           "target": "skills/using-systematic/references/opencode-profile.md",
-          "integrity": "sha256-DawSEyXKkZ1KkVgDQMC5jKzndyZVjjyLMQalYHsXqOg="
+          "integrity": "sha256-r77whR1Bijb+Z7Re1/sh8bXw4/fbAy2BmhPLm1HFkCE="
         },
         {
           "path": "skills/using-systematic/references/opencode-v2-profile.md",

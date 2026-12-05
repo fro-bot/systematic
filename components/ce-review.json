@@ -1,10 +1,10 @@
 {
   "name": "ce-review",
   "dist-tags": {
-    "latest": "3.40.2"
+    "latest": "3.41.0"
   },
   "versions": {
-    "3.40.2": {
+    "3.41.0": {
       "name": "ce-review",
       "type": "skill",
       "description": "Structured code review using tiered persona agents, confidence-gated findings, and a merge/dedup pipeline. Use when reviewing code changes before creating a PR.",
@@ -12,7 +12,7 @@
         {
           "path": "skills/ce-review/SKILL.md",
           "target": "skills/ce-review/SKILL.md",
-          "integrity": "sha256-fKh6tDbLRqhOs6AbSNIhwODw69H4DiL1/4bFI61J2y8="
+          "integrity": "sha256-Fw2ZM8BZHbe2/zWS8nwos+bX0QpKczitO0/5bKjScPc="
         },
         {
           "path": "skills/ce-review/references/diff-scope.md",
@@ -32,7 +32,7 @@
         {
           "path": "skills/ce-review/references/pipeline-invocation.md",
           "target": "skills/ce-review/references/pipeline-invocation.md",
-          "integrity": "sha256-QhMzmwt5USCW32RQg6//X3IfL5Ogt67tg1v8brm8JiE="
+          "integrity": "sha256-zLg8fffmC+/gpggIKTKOdRLJwUBuIk/28m3jeaKtAqI="
         },
         {
           "path": "skills/ce-review/references/resolve-base.sh",
@@ -62,12 +62,12 @@
         {
           "path": "skills/ce-review/references/subagent-template.md",
           "target": "skills/ce-review/references/subagent-template.md",
-          "integrity": "sha256-OFuwTn3CgtgDaTUQVq6Aw8nv2IU0+HoeedjPqwbdXhM="
+          "integrity": "sha256-Db+UxF/lBdjBiEK1q0UN58RZOO9NVa6ozm6Pp//57D8="
         },
         {
           "path": "skills/ce-review/references/synthesis-artifact-contract.md",
           "target": "skills/ce-review/references/synthesis-artifact-contract.md",
-          "integrity": "sha256-+3nBxrLYwwvRyiNZS46D3vCARDOA/QAkTttZdZN7ONE="
+          "integrity": "sha256-DONRjd/eX4dUypPwsDbLJPNQX5/FDtfHycUDqhYgBCk="
         },
         {
           "path": "skills/ce-review/references/validator-template.md",

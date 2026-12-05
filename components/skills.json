@@ -1,10 +1,10 @@
 {
   "name": "skills",
   "dist-tags": {
-    "latest": "3.40.2"
+    "latest": "3.41.0"
   },
   "versions": {
-    "3.40.2": {
+    "3.41.0": {
       "name": "skills",
       "type": "bundle",
       "description": "All Systematic skills",

@@ -1,10 +1,10 @@
 {
   "name": "test-driven-development",
   "dist-tags": {
-    "latest": "3.40.2"
+    "latest": "3.41.0"
   },
   "versions": {
-    "3.40.2": {
+    "3.41.0": {
       "name": "test-driven-development",
       "type": "skill",
       "description": "Use when implementing any feature or bugfix, before writing implementation code",
