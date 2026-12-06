@@ -1,10 +1,10 @@
 {
   "name": "agent-explorer",
   "dist-tags": {
-    "latest": "3.41.0"
+    "latest": "3.41.1"
   },
   "versions": {
-    "3.41.0": {
+    "3.41.1": {
       "name": "agent-explorer",
       "type": "agent",
       "description": "Codebase scout. Finds where something lives, how a feature is wired, and which files a change would touch, then reports paths and line numbers. May run commands and write scratch files and briefs to get the answer, but does not change repo source unless asked. Use for fast, parallel discovery before planning or editing.",

@@ -1,10 +1,10 @@
 {
   "name": "agent-councillor",
   "dist-tags": {
-    "latest": "3.41.0"
+    "latest": "3.41.1"
   },
   "versions": {
-    "3.41.0": {
+    "3.41.1": {
       "name": "agent-councillor",
       "type": "agent",
       "description": "One independent seat in a council. Reads the question and the code, forms its own view, and returns a structured verdict with stance, reasoning and uncertainty. Read-only. Dispatched by the orchestrator for council runs, or directly when a second opinion is wanted.",
