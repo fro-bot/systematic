@@ -638,6 +638,11 @@
 <td>No</td>
 <td>Empty, which means run tracing is off. The full <code dir="auto">https</code> URL of your OTLP collector’s traces route.</td>
 </tr>
+<tr>
+<td><code dir="auto">stamp-revisions</code></td>
+<td>No</td>
+<td>Empty, which does nothing. Temporary: a JSON request that restores the revision on report rows stored before revisions existed. Each entry must first be checked against the run named in it, by rebuilding the candidate’s revision from that run’s record and comparing it with the stored row’s run and attempt; the workflow does not check the stored text. Leave it empty; it is removed once those rows are settled.</td>
+</tr>
 </tbody>
 </table>
 <p>Both secrets are required: <code dir="auto">OPENCODE_AUTH_JSON</code> and <code dir="auto">OPENCODE_CONFIG</code>. The first job fails red when either is empty. A third, <code dir="auto">FRO_BOT_TRACE_TOKEN</code>, is optional: the bare token for the collector in <code dir="auto">trace-endpoint</code>. When the endpoint is set without the token, tracing is off for the run.</p>
