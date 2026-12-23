@@ -80,6 +80,7 @@
 <li>
 <p><strong>Restart OpenCode</strong></p>
 <p>Close and reopen your OpenCode session. Systematic registers all bundled skills, agents and commands automatically on startup: through OpenCode’s <code dir="auto">config</code> hook on v1, and through the plugin’s <code dir="auto">setup</code> function on v2. No manual wiring, no scaffolding commands. On v2, Systematic reads <code dir="auto">systematic.json</code> once at startup, so restart OpenCode after you change it.</p>
+<p>The package also has a TUI part, which an OpenCode v2 TUI loads by itself to show Systematic’s <a href="/systematic/guides/architecture/#diagnostics">diagnostics</a>; on OpenCode v1, <code dir="auto">opencode plugin</code> may add a <code dir="auto">tui.json</code> entry for it, which does nothing.</p>
 </li>
 <li>
 <p><strong>Verify it’s working</strong></p>
