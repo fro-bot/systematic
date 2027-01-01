@@ -625,7 +625,7 @@
 </tr>
 </tbody>
 </table>
-<p><code dir="auto">researcher-model</code> also takes <code dir="auto">provider/model#variant</code> in place of the <code dir="auto">variant</code> input; giving both fails the run, and <code dir="auto">parent-model</code> takes no suffix.</p>
+<p>Both models also take <code dir="auto">provider/model#variant</code>. For <code dir="auto">researcher-model</code>, the suffix takes the place of the <code dir="auto">variant</code> input, and giving both fails the run.</p>
 <p>Both secrets are required: <code dir="auto">OPENCODE_AUTH_JSON</code> and <code dir="auto">OPENCODE_CONFIG</code>. The first job fails red when either is empty. A third, <code dir="auto">FRO_BOT_TRACE_TOKEN</code>, is optional: the bare token for the collector in <code dir="auto">trace-endpoint</code>. When the endpoint is set without the token, tracing is off for the run.</p>
 </li>
 <li>
