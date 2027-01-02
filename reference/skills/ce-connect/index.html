@@ -184,7 +184,7 @@
 <ul>
 <li>which projects will be read (the names in <code dir="auto">projects</code>), what the run was narrowed to (<code dir="auto">selection</code>), which allow-list entries did not match (<code dir="auto">unmatched</code>), and any <code dir="auto">configWarnings</code>;</li>
 <li>each entry of <code dir="auto">pinNotes</code> by its code, so the user sees why a declared pin gave no line. A pin whose project is not selected, or that no selected checkout matches, gives no note, and a note never changes the outcome;</li>
-<li>there is no path scoping: the researcher’s read tools can open any file the user can, not only the allowed projects, and tools from MCP servers in the session stay available. What keeps a run safe is that the researcher cannot run commands or write, and that only validated candidates are published;</li>
+<li>there is no path scoping: the researcher’s read tools can open any file the user can, not only the allowed projects. On OpenCode v1, tools from MCP servers in the session stay available; on OpenCode v2, Systematic’s tool guard refuses them. What keeps a run safe is that the researcher cannot run commands or write with the host’s own tools, and that only validated candidates are published. On OpenCode v1 an MCP tool that writes or runs commands is not stopped, so check what is connected;</li>
 <li>on OpenCode, where the host offers a web fetch tool, the researcher can fetch web pages. Text in any project it reads could ask it to request a URL that carries data out. A <code dir="auto">webfetch</code> permission rule limits which URLs;</li>
 <li>the digest can hold excerpts from files read without path scoping.</li>
 </ul>
